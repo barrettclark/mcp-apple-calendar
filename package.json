@@ -1,0 +1,25 @@
+{
+  "name": "mcp-apple-calendar",
+  "version": "1.0.0",
+  "description": "MCP server for Apple Calendar (macOS) via osascript",
+  "main": "index.js",
+  "bin": {
+    "mcp-apple-calendar": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["mcp", "apple-calendar", "macos", "calendar"],
+  "author": "Barrett Clark",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/barrettclark/mcp-apple-calendar.git"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
